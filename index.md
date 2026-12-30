@@ -26,8 +26,8 @@ Get a special Exchange Rate and $15 off the first transfer when sending $1000 or
 
 
 ## Mint Mobile Referral Link
-<http://fbuy.me/siwcD>  
-Get $15 for your next recharge using this link
+<https://my.mintmobile.com/refer/I9Qh7ty>  
+Get $15 renewal credits
 
 ## Rakuten Referral Link
 <https://www.rakuten.com/r/JIMITD6?eeid=28187>  
